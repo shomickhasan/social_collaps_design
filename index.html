@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="dist/css/style.css">
+</head>
+    <body>
+        <!-- main body  -->
+        <div class="main-socal-nav">
+          <a href="#" class="socoal-item " id="open">
+            <i class="fas fa-arrow-left"></i>
+          </a>
+          <div class="social-logo collaps_out">
+            <a href="#" class="socoal-item whatsapp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="#" class="socoal-item phonecall">
+              <i class="fas fa-phone"></i>
+            </a>
+            <a href="#" class="socoal-item comment">
+              <i class="fas fa-comment-dots"></i>
+            </a>
+            <a href="#" class="socoal-item message">
+              <i class="fas fa-message"></i>
+            </a>
+            <a href="#" class="socoal-item" id="close">
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+          
+
+         
+        </div><!-- end main body  -->
+        <script src="dist/js/jquery-3.2.1.min.js"></script>
+        <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+        <script src="dist/js/popper.min.js"></script>
+        <script src="dist/js/bootstrap.min.js"></script>
+        <script src="dist/js/custome.js"></script>
+
+        <script>
+          $(document).ready(function () {
+            $('#close').click(function(){
+                $('.social-logo').addClass('collaps_out');
+                $('#open').delay(300).removeClass('collaps_out').fadeIn(400);
+            });
+            $('#open').click(function(){
+              $('.social-logo').removeClass('collaps_out').fadeIn(400);
+              $('#open').addClass('collaps_out').fadeIn(800);
+            });
+          });
+        </script>
+    </body>
+</html>

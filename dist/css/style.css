@@ -1,0 +1,83 @@
+.main-socal-nav a:hover{
+  background-color:#24A315;
+  padding-left: 30px;
+}
+
+.main-socal-nav{
+  position: fixed;
+  top: 200px;
+  right: 0px;
+ 
+}
+.social-logo{
+  z-index: 1000;
+  transition: all linear 0.1s;
+  overflow: hidden;
+  flex-direction: column;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  
+}
+.main-socal-nav a {
+  text-decoration: none;
+  padding: 20px;
+  flex: 1;
+}
+
+.main-socal-nav i{
+  color: #fff;
+  font-size: 25px;
+  display: block;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+}
+.socoal-item{
+  display: block;
+  transition: all linear 0.1s;
+  /* width: 65px; */
+}
+
+.whatsapp{
+  background-color: #24A315;
+}
+
+.phonecall{
+  background-color: #DD4B39;
+}
+.comment{
+  background-color: #44BBF3;
+}
+.message{
+  background-color: #FBC916;
+}
+
+.socoal-item:hover{
+  /* width: 80px; */
+  /* padding-left: 10px; */
+  
+}
+
+
+#close i{
+  color: #000;
+}
+/* open button  */
+#open i{
+  display: block;
+  color: #000;
+}
+#open:hover, #close:hover{
+  background-color: #DD4B39;
+  color: #fff !important;
+}
+.collaps_out{
+  position: absolute;
+  right: -70px;
+  transition: all linear 0.1s;
+  animation-duration: 0.1s;
+  
+    
+}
+
